@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Incidentes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🚨 Sistema de Incidentes</h1>
+
+        <p>
+            Reporte ciudadano de problemas urbanos
+        </p>
+
+    </header>
+
+    <section class="stats">
+
+        <div class="stat">
+            <h2 id="total">0</h2>
+            <p>Total</p>
+        </div>
+
+        <div class="stat">
+            <h2 id="pendientes">0</h2>
+            <p>Pendientes</p>
+        </div>
+
+        <div class="stat">
+            <h2 id="resueltos">0</h2>
+            <p>Resueltos</p>
+        </div>
+
+    </section>
+
+    <form id="formulario">
+
+        <input
+            type="text"
+            id="titulo"
+            placeholder="Título del incidente"
+            required
+        >
+
+        <textarea
+            id="descripcion"
+            placeholder="Descripción"
+            required
+        ></textarea>
+
+        <select id="categoria">
+
+            <option value="Basura">
+                Basura
+            </option>
+
+            <option value="Alumbrado">
+                Alumbrado
+            </option>
+
+            <option value="Inundación">
+                Inundación
+            </option>
+
+            <option value="Seguridad">
+                Seguridad
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Registrar Incidente
+        </button>
+
+    </form>
+
+    <div id="listaIncidentes"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
